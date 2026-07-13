@@ -1,0 +1,5 @@
+"DOTAAbilities"
+{
+    #base "heroes/ringmaster.txt"
+    #base "heroes/kez.txt"
+}

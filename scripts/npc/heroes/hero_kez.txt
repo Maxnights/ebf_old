@@ -1,0 +1,201 @@
+"DOTAAbilities"
+{
+	//=================================================================================================================
+	// Innate Ability: Switch Discipline
+	//=================================================================================================================
+	"kez_switch_discipline"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET | DOTA_ABILITY_BEHAVIOR_IMMEDIATE"
+		"MaxLevel"						"1"
+	}
+
+	//=================================================================================================================
+	// Katana Mode: Echo Slash
+	//=================================================================================================================
+	"kez_echo_slash"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"AbilitySound"					"Hero_Kez.EchoSlash.Cast"
+		
+		"MaxLevel"						"7"
+		"LevelsBetweenUpgrades"			"3"
+
+		"AbilityCastRange"				"800"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCooldown"				"14 12 10 9 8 7 6"
+		"AbilityManaCost"				"75 90 105 120 135 150 165"
+
+		"AbilityValues"
+		{
+			"damage_pct"				"70 85 100 120 150 180 220"
+			"hero_bonus_damage"			"1200 3600 9500 22000 48000 95000 185000"
+			"slow_duration"				"0.25"
+			"delay"						"1.2"
+		}
+	}
+
+	//=================================================================================================================
+	// Katana Mode: Grappling Claw
+	//=================================================================================================================
+	"kez_grappling_claw"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilitySound"					"Hero_Kez.GrapplingClaw.Cast"
+		
+		"MaxLevel"						"7"
+		"LevelsBetweenUpgrades"			"3"
+
+		"AbilityCastRange"				"800 850 900 950 1000 1050 1100"
+		"AbilityCastPoint"				"0.15"
+		"AbilityCooldown"				"15 13 11 10 9 8 7"
+		"AbilityManaCost"				"50 60 70 80 90 100 110"
+
+		"AbilityValues"
+		{
+			"impact_damage"				"600 1800 4500 10000 22000 45000 85000"
+			"slow_pct"					"40 45 50 55 60 65 70"
+			"slow_duration"				"2"
+		}
+	}
+
+	//=================================================================================================================
+	// Katana Mode: Kazurai Katana
+	//=================================================================================================================
+	"kez_kazurai_katana"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_PASSIVE"
+		"MaxLevel"						"7"
+		"LevelsBetweenUpgrades"			"3"
+
+		"AbilityValues"
+		{
+			"bleed_damage_pct"			"4 6 8 10 12 14 16"
+			"bleed_duration"			"5"
+			"max_stacks"				"99"
+		}
+	}
+
+	//=================================================================================================================
+	// Katana Ultimate: Raptor Dance
+	//=================================================================================================================
+	"kez_raptor_dance"
+	{
+		"AbilityType"					"DOTA_ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"AbilitySound"					"Hero_Kez.RaptorDance.Cast"
+		
+		"MaxLevel"						"6"
+		"LevelsBetweenUpgrades"			"6"
+
+		"AbilityCastPoint"				"0.3"
+		"AbilityCooldown"				"50 45 40 35 30 25"
+		"AbilityManaCost"				"100 125 150 175 200 225"
+
+		"AbilityValues"
+		{
+			"radius"					"450 475 500 525 550 600"
+			"slash_damage"				"1500 4800 12000 28000 65000 140000"
+			"strikes_count"				"5 6 7 8 9 10"
+		}
+	}
+
+	//=================================================================================================================
+	// Sai Mode: Falcon Rush
+	//=================================================================================================================
+	"kez_falcon_rush"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_UNIT_TARGET"
+		"AbilityUnitTargetTeam"			"DOTA_UNIT_TARGET_TEAM_ENEMY"
+		"AbilityUnitTargetType"			"DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC"
+		"AbilitySound"					"Hero_Kez.FalconRush.Cast"
+		
+		"MaxLevel"						"7"
+		"LevelsBetweenUpgrades"			"3"
+
+		"AbilityCastRange"				"825"
+		"AbilityCastPoint"				"0.1"
+		"AbilityCooldown"				"18 16 14 12 11 10 9"
+		"AbilityManaCost"				"80 90 100 110 120 130 140"
+
+		"AbilityValues"
+		{
+			"duration"					"5 6 7 8 9 10 11"
+			"rush_speed"				"1600"
+			"attack_speed_bonus"		"60 70 80 90 100 110 120"
+		}
+	}
+
+	//=================================================================================================================
+	// Sai Mode: Talon Toss
+	//=================================================================================================================
+	"kez_talon_toss"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_POINT"
+		"AbilityUnitDamageType"			"DAMAGE_TYPE_PHYSICAL"
+		"AbilitySound"					"Hero_Kez.TalonToss.Cast"
+		
+		"MaxLevel"						"7"
+		"LevelsBetweenUpgrades"			"3"
+
+		"AbilityCastRange"				"650 750 850 950 1050 1150 1200"
+		"AbilityCastPoint"				"0.2"
+		"AbilityCooldown"				"12 11 10 9 8 7 6"
+		"AbilityManaCost"				"60 70 80 90 100 110 120"
+
+		"AbilityValues"
+		{
+			"impact_damage"				"900 2700 6500 14000 30000 65000 120000"
+			"silence_duration"			"1.5 1.8 2.1 2.4 2.7 3.0 3.3"
+			"projectile_speed"			"1500"
+		}
+	}
+
+	//=================================================================================================================
+	// Sai Mode: Shodo Sai
+	//=================================================================================================================
+	"kez_shodo_sai"
+	{
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilitySound"					"Hero_Kez.ShodoSai.Cast"
+		
+		"MaxLevel"						"7"
+		"LevelsBetweenUpgrades"			"3"
+
+		"AbilityCastPoint"				"0.0"
+		"AbilityCooldown"				"24 21 18 15 12 10 8"
+		"AbilityManaCost"				"40 45 50 55 60 65 70"
+
+		"AbilityValues"
+		{
+			"parry_duration"			"1.5"
+			"mark_duration"				"4 5 6 7 8 9 10"
+			"crit_multiplier"			"125 150 175 200 225 250 275"
+		}
+	}
+
+	//=================================================================================================================
+	// Sai Ultimate: Raven's Veil
+	//=================================================================================================================
+	"kez_ravens_veil"
+	{
+		"AbilityType"					"DOTA_ABILITY_TYPE_ULTIMATE"
+		"AbilityBehavior"				"DOTA_ABILITY_BEHAVIOR_NO_TARGET"
+		"AbilitySound"					"Hero_Kez.RavensVeil.Cast"
+		
+		"MaxLevel"						"6"
+		"LevelsBetweenUpgrades"			"6"
+
+		"AbilityCastPoint"				"0.3"
+		"AbilityCooldown"				"60 55 50 45 40 35"
+		"AbilityManaCost"				"150 175 200 225 250 275"
+
+		"AbilityValues"
+		{
+			"radius"					"600 650 700 750 800 900"
+			"invis_duration"			"5 6 7 8 9 10"
+			"blind_pct"					"40 45 50 55 60 70"
+		}
+	}
+}
